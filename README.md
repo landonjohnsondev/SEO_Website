@@ -9,7 +9,7 @@ The website is no longer active, but the source code in this repo lets you use t
 The goal of the project was to compete with the other groups for the highest ranking website.
 Other criteria for the website included a visually pleasing aesthetic, responsive design, and ease of navigation.
 The website used the domain sprayshoestore.com and the business name SpraySoles. 
-We used AI-generated art for the Neon Lightwear, Snowflake Sneakers, Controller Kicks, and logo images.
+We used AI-generated art for the Neon Lightwear, Snowflake Sneakers, Controller Kicks, and logo images. The coding and design of the website was done ourselves.
 
 The website achieved the following at its peak.
 * 1st result with Bing search ”spray shoe store” (1st place result vs local competitors)
