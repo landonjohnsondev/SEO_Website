@@ -125,12 +125,12 @@ function removeVal(arr, indx)
 
 function placeCardsRandomly()
 {
-	imgArrPlace = ["shoe2.jpg", "shoe3.jpg", "shoe4.jpg", "sprayCan1.jpeg", "sprayCan2.jpeg", "pinkShoes.jpg", "sprayCan4.jpg", "sprayShoes.jpeg", "blueSpray.jpg", "croppedneonpromononhero.png", "croppedchristmasimage.jpg", "fixedgamerpromononhero.png"];
-        itemNamesPlace = ["White Spray Shoes", "Glow Spray Shoes", "Red Spray Shoes", "Black Spray Can", "Purple Spray Can", "Pink Spray Shoes", "Dark Spray Can", "Purple Spray Shoes", "Blue Spray Bottle", "Neon Lightwear", "Snowflake Sneakers", "Controller Kicks"];
+	imgArrPlace = ["shoe2.jpg", "shoe3.jpg", "shoe4.jpg", "sprayCan1.jpeg", "sprayCan2.jpeg", "pinkShoes.jpg", "sprayCan4.jpg", "sprayShoes.jpeg", "blueSpray.jpg"];
+        itemNamesPlace = ["White Spray Shoes", "Glow Spray Shoes", "Red Spray Shoes", "Black Spray Can", "Purple Spray Can", "Pink Spray Shoes", "Dark Spray Can", "Purple Spray Shoes", "Blue Spray Bottle"];
 
 	cardArea = document.getElementById("results");
 	cardArea.innerHTML = "";
-	for(let itemsToPlace=12; itemsToPlace > 0; itemsToPlace--)
+	for(let itemsToPlace=9; itemsToPlace > 0; itemsToPlace--)
 	{
 		let randIndx = getRandomInt(itemsToPlace);
 		cardArea.innerHTML += "<div class=\"card\"><img src=\"images/" + imgArrPlace[randIndx] + "\"><h2>" + itemNamesPlace[randIndx] + "</h2><button>View</button></div>";
